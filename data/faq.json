@@ -13,6 +13,74 @@
   },
   {
     "question": "How can I contact support?",
-    "answer": "Email support@example.com or use the Help Center chat from 9am\u20136pm IST, Monday to Friday."
+    "answer": "Email support@example.com or use the Help Center chat from 9am–6pm IST, Monday to Friday."
+  },
+  {
+    "question": "Hi",
+    "answer": "Hello! How can I assist you today?"
+  },
+  {
+    "question": "Hello",
+    "answer": "Hi there! How can I help you?"
+  },
+  {
+    "question": "Hey",
+    "answer": "Hey! How can I support you today?"
+  },
+  {
+    "question": "Thank you",
+    "answer": "You're welcome! Happy to help 😊"
+  },
+  {
+    "question": "Thanks",
+    "answer": "No problem! Glad I could assist."
+  },
+  {
+    "question": "Good morning",
+    "answer": "Good morning! Hope you have a great day ahead 🌞"
+  },
+  {
+    "question": "Good afternoon",
+    "answer": "Good afternoon! How’s your day going so far?"
+  },
+  {
+    "question": "Good evening",
+    "answer": "Good evening! How can I help you tonight?"
+  },
+  {
+    "question": "Good night",
+    "answer": "Good night! Sweet dreams 🌙"
+  },
+  {
+    "question": "What are your working hours?",
+    "answer": "Our support team is available from 9am–6pm IST, Monday to Friday."
+  },
+  {
+    "question": "Where are you located?",
+    "answer": "Our headquarters are in Bangalore, India, but we serve customers worldwide."
+  },
+  {
+    "question": "Do you have a mobile app?",
+    "answer": "Yes, our mobile app is available on both iOS and Android. Search for 'Smart FAQ Bot' in the app store."
+  },
+  {
+    "question": "Can I change my order?",
+    "answer": "Yes, you can modify your order within 12 hours of placing it. Please contact support for assistance."
+  },
+  {
+    "question": "How do I cancel my subscription?",
+    "answer": "You can cancel your subscription anytime from your account settings page."
+  },
+  {
+    "question": "Is my data secure?",
+    "answer": "Yes, we use industry-standard encryption and follow a strict privacy policy to keep your data secure."
+  },
+  {
+    "question": "Do you offer discounts?",
+    "answer": "Yes, we run seasonal promotions and discounts. Subscribe to our newsletter to stay updated."
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept credit cards, debit cards, PayPal, UPI, and net banking."
   }
 ]
